@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-9p8eqr.antam89.site/sitemap.xml
